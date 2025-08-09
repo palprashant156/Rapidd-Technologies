@@ -1,0 +1,5 @@
+/Users/jay/Developer/Rapidd Technologies/task_2/TimeVisualizer/obj/Release/net8.0/TimeVisualizer.csproj.AssemblyReference.cache
+/Users/jay/Developer/Rapidd Technologies/task_2/TimeVisualizer/obj/Release/net8.0/TimeVisualizer.GeneratedMSBuildEditorConfig.editorconfig
+/Users/jay/Developer/Rapidd Technologies/task_2/TimeVisualizer/obj/Release/net8.0/TimeVisualizer.AssemblyInfoInputs.cache
+/Users/jay/Developer/Rapidd Technologies/task_2/TimeVisualizer/obj/Release/net8.0/TimeVisualizer.AssemblyInfo.cs
+/Users/jay/Developer/Rapidd Technologies/task_2/TimeVisualizer/obj/Release/net8.0/TimeVisualizer.csproj.CoreCompileInputs.cache
